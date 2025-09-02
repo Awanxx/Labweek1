@@ -1,0 +1,18 @@
+<resources>
+
+    <string name="app_name">LabWeek1</string>
+    <string name="error_message">Error!</string>
+
+    <!-- Input Nama -->
+    <string name="name_hint">Budi</string>
+    <string name="name_value">...</string>
+    <string name="button_name_value">Kirim</string>
+    <string name="name_greet">Namaku adalah:</string>
+    <string name="name_empty">Nama tidak boleh kosong!</string>
+
+    <!-- Input NIM -->
+    <string name="student_number_hint">00000100200</string>
+    <string name="student_number_label">Nomor Mahasiswa</string>
+    <string name="student_number_invalid">Student number has to be 11 digits long</string>
+
+</resources>
